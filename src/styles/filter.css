@@ -1,0 +1,52 @@
+
+.ButtonDiv {
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+  margin-left: 270px;
+  margin-top: 20px;
+ 
+}
+
+.ButtonDiv button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid;
+  transition: 0.2s ease;
+}
+
+.allBtn {
+  color: #374151;
+  background: #f3f4f6;
+  border-color: #9ca3af;
+}
+
+.appliedBtn {
+  color: #2563eb;
+  background: #dbeafe;
+  border-color: #2563eb;
+}
+
+.interviewBtn {
+  color: #a16207;
+  background: #fef3c7;
+  border-color: #eab308;
+}
+
+.offerBtn {
+  color: #15803d;
+  background: #dcfce7;
+  border-color: #22c55e;
+}
+
+.rejectedBtn {
+  color: #dc2626;
+  background: #fee2e2;
+  border-color: #ef4444;
+}
+
+.ButtonDiv button:hover {
+  filter: brightness(0.95);
+}

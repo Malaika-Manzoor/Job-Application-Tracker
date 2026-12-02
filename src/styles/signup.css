@@ -1,0 +1,159 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 35px;
+    background: linear-gradient(135deg, #f0f3ff, #eaf5ff);
+    font-family: Arial, sans-serif;
+}
+
+.formDiv {
+    width: 50%;
+    max-width: 520px;
+    padding: 45px;
+    background: #ffffff;
+    
+    box-shadow: 0 12px 40px rgba(38, 48, 75, 0.10);
+
+    
+}
+
+.formDiv h3 {
+    color: #17243a;
+    font-size: 30px;
+    margin-bottom: 10px;
+    text-align: center;
+    
+}
+
+.formDiv p {
+    color: #7b8495;
+    font-size: 14px;
+    text-align: center;
+}
+
+.formDiv form {
+    display: flex;
+    flex-direction: column;
+}
+
+.formDiv label {
+     color: #27364d;
+    font-weight: 600;
+    margin-bottom: 8px;
+    margin: 15px 0 7px;
+}
+
+.formDiv input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #dce2eb;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.formDiv input:focus {
+    border-color: #83bded;
+    box-shadow: 0 0 0 3px rgba(237, 131, 176, 0.12);
+}
+
+.formDiv button {
+    margin-top: 22px;
+    padding: 14px;
+    border: none;
+    
+    background: #6e7dd3;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formDiv button:hover {
+    background: #223d85;
+    transform: translateY(-2px);
+}
+
+.formDiv a{
+     color: #477899;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.formDiv a:hover {
+    text-decoration: underline;
+}
+
+.error {
+    color: #dc3545 !important;
+    font-size: 13px !important;
+}
+
+.success {
+    color: #198754 !important;
+    font-size: 13px !important;
+}
+
+.sideImge {
+     width: 50%;
+    max-width: 520px;
+    height:653px;
+    background: linear-gradient(145deg, #f6f6f7, #c4dcf1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+   
+    align-items: center; 
+}
+
+.sideImge img {
+     transform: translateY(37px);
+}
+
+.start {
+    color: #27364d;
+    line-height: 1.7;
+    max-width: 420px;
+    font-size: 15px;
+    
+    
+}
+
+.sideImge .start span {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #27364d;
+}
+
+
+
+
+
+
+
+
+@media (max-width: 850px) {
+    .container {
+        padding: 20px;
+    }
+
+    .formDiv {
+        width: 100%;
+    }
+
+    .sideImge {
+        display: none;
+    }
+}

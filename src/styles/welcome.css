@@ -1,0 +1,77 @@
+
+.welcomeBanner {
+    width: 100%;
+    min-height: 230px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 20px 40px;
+    box-sizing: border-box;
+    background: linear-gradient(120deg, #e5d5ff, #f4d9fa);
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+/* Illustration */
+
+.welcomeImage {
+    width: 22%;
+}
+
+.welcomeImage img {
+    width: 100%;
+    max-width: 190px;
+    height: 180px;
+    object-fit: contain;
+}
+
+/* Welcome Text */
+
+.welcomeText {
+    flex: 1;
+}
+
+.welcomeText h1 {
+    color: #28145e;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.welcomeText p {
+    color: #514078;
+    font-size: 16px;
+}
+
+/* Quote */
+
+.welcomeQuote {
+    width: 25%;
+    text-align: center;
+    color: #7135d5;
+    font-style: italic;
+    font-size: 15px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .welcomeBanner {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .welcomeImage,
+    .welcomeQuote {
+        width: 100%;
+    }
+
+    .welcomeImage img {
+        height: 130px;
+    }
+
+    .welcomeText h1 {
+        font-size: 23px;
+    }
+}

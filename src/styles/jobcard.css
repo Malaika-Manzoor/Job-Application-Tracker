@@ -1,0 +1,36 @@
+
+.jobList {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 25px;
+}
+
+
+.statusDropdown {
+  padding: 7px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.statusDropdown.applied {
+  color: #2563eb;
+  background: #dbeafe;
+}
+
+.statusDropdown.interview {
+  color: #a16207;
+  background: #fef3c7;
+}
+
+.statusDropdown.offer {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.statusDropdown.rejected {
+  color: #dc2626;
+  background: #fee2e2;
+}
+
