@@ -11,7 +11,7 @@ function SignUp(){
     const [error, setError] = useState("")
     const [success, setSuccess] = useState("")
 
-    const side = '/public/images/job-seeker.png'
+    const side = '/images/job-seeker.png'
 
     const navigate = useNavigate()
     function handleSubmit(e){
