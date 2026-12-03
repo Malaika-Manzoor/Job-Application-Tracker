@@ -1,6 +1,6 @@
 import {useState} from 'react'
 import {Link,useNavigate} from 'react-router-dom'
-import {getUser} from './localStorage'
+import {getUser,setLogin} from './localStorage'
 import "../styles/signup.css";
 
 function Login(){
@@ -33,6 +33,7 @@ function Login(){
         }
 
         setSuccess("Account Login successfully")
+        setLogin()
         navigate("/dashboard")
         
         setTimeout(() => {
