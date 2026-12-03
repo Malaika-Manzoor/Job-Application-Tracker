@@ -18,9 +18,11 @@ function App() {
         <Route path="/signup" element={<SignUp/>}/>
         <Route path="/login" element={<Login/>} />
         
-        <Route path="/dashboard" element={<ErrorBoundries><Dashboard/></ErrorBoundries>} />
+         <Route element={<ProtectedRoutes/>}>
         
-        <Route path="/add-job" element={<AddJob/>} />
+            <Route path="/dashboard" element={<ErrorBoundries><Dashboard/></ErrorBoundries>} />
+            <Route path="/add-job" element={<AddJob/>} />
+        </Route>
      </Routes>
     </>
   )
