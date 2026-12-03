@@ -1,19 +1,23 @@
 import { addJob,deleteJob,updateJob } from "../features/jobSlice";
 import { useDispatch,useSelector } from "react-redux";
+import {useCallback} from 'react';
 function useJob(){
+
     const jobs = useSelector(state=>state.jobs.jobs)
     const dispatch = useDispatch()
 
-    const handleAddJob=(job)=>{
+    const handleAddJob=useCallback((job)=>{
         dispatch(addJob(job))
-    }
-    const handleDelete=(id)=>{
+    },[dispatch])
+    
+    const handleDelete=useCallback((id)=>{
         dispatch(deleteJob(id))
-    }
-    const handleUpdate=(id,status)=>{
-        dispatch(updateJob({id,status}))
+    },[dispatch])
 
-    }
+    const handleUpdate=useCallback((id,status)=>{
+        dispatch(updateJob({id,status}))
+    },[dispatch])
+
 
     return {jobs,handleAddJob,handleDelete,handleUpdate}
 }
