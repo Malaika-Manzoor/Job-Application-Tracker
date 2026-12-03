@@ -4,6 +4,7 @@ import Login from './pages/Login'
 import Dashboard from './pages/Dashboard'
 import AddJob from './pages/AddJob'
 import ErrorBoundries from './components/ErrorBoundries'
+import ProtectedRoutes from './components/ProtectedRoutes'
 
 
 
