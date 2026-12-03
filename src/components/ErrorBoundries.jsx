@@ -13,7 +13,7 @@ export default class ErrorBoundries extends React.Component {
         return{hasError:true}
     }
 
-    static componentDidCatch(error,Info){
+    componentDidCatch(error,Info){
         console.error("Error Caught",error)
     }
   render() {
