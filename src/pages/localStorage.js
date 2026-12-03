@@ -8,3 +8,6 @@ export function getUser(){
 export function setLogin() {
   localStorage.setItem("isLoggedIn", "true");
 }
+export function isLoggedIn() {
+  return localStorage.getItem("isLoggedIn") === "true";
+}
